@@ -1,5 +1,5 @@
 ### Analyzer 
-An analyzer transformes input Text into a Token Stream.  Analyzers are composed of one or more constituent pieces to form a pipeline.  The pipe consists of zero or more Character Filters, followed by a single Tokenizer, followed by zero or more Token Filters.  The input Text is run through this pipeline to produce the resulting Token Stream.
+An analyzer transformes input Text into a Token Stream.  Analyzers are composed of one or more constituent pieces to form a pipeline.  The pipe consists of zero or more Character Filters, followed by a single Tokenizer, followed by zero or more [Token Filters](#token-filter).  The input Text is run through this pipeline to produce the resulting Token Stream.
 
 ### Character Filter 
 A character filter processes input text to remove undesirable characters.  For example, if your input documents are HTML pages, you might use a character to remove the HTML tags.  Sometimes character filters replace the input characters with whitepspace so as not to disturb the original byte offsets of the remaining text.
