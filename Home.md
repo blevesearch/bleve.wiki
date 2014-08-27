@@ -7,3 +7,4 @@ Welcome to the bleve wiki!
 # Developers
 
 [Building](wiki/Building)
+[Contributing](wiki/Contributing)
