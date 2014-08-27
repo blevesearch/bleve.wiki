@@ -4,6 +4,8 @@ Welcome to the bleve wiki!
 
 [Terminology](wiki/Terminology)
 
+[Text Analysis](wiki/Text-Analysis)
+
 # Developers
 
 [Building](wiki/Building)
