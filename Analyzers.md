@@ -3,6 +3,7 @@
 * [Keyword](Keyword-Analyzer)
 * [Simple](Simple-Analyzer)
 * [Standard](Standard-Analyzer)
+* [Detect Language](Detect Language Analyzer)
 
 ## Language Specific Analyzers
 
