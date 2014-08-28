@@ -1,0 +1,1 @@
+The Apostrophe Token Filter removes all characters after an apostrophe.
