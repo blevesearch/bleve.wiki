@@ -1,8 +1,8 @@
 ## General Purpose Analyzers
 
 * [Keyword](Keyword-Analyzer)
-* [Simple](wiki/Simple-Analyzer)
-* [Standard](wiki/Standard-Analyzer)
+* [Simple](Simple-Analyzer)
+* [Standard](Standard-Analyzer)
 
 ## Language Specific Analyzers
 
