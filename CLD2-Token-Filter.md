@@ -1,0 +1,1 @@
+The CLD2 Token Filter will take the text from each token and pass it to the [Compact Language Detection 2](https://code.google.com/p/cld2/) library.  Each token is replaced with a new token corresponding to the ISO 639 language code detected.  Input text should already be converted to lower case.
