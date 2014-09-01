@@ -1,0 +1,1 @@
+The match all query will match all documents in the index.
