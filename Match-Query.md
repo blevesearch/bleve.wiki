@@ -1,0 +1,1 @@
+A match query is like a term query, but the input text is analyzed first.  An attempt is made to use the same analyzer that was used when the field was indexed.
