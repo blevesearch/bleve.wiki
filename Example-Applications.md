@@ -1,7 +1,8 @@
 ## Wiki Indexer
 
-The [bleve-wiki-indexer]() maintains a searchable bleve index of all these wiki pages.
-[Source Code]()
+The [bleve-wiki-indexer](Wiki Search) maintains a searchable bleve index of all these wiki pages.
+[Source Code](https://github.com/blevesearch/bleve-wiki-indexer)
+[Try it out, live](http://wikisearch.blevesearch.com/search/)
 
 ## Beer Search
 
