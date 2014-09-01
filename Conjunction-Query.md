@@ -1,0 +1,1 @@
+The conjunction query is a compound query.  Result documents must satisfy all of the child queries.
