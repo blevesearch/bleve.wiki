@@ -16,6 +16,8 @@ Stemming is just one way in which the text can be transformed, the key here is t
 
 ### Text Analysis in bleve
 
+[Analyzers](Analyzers) are used to transform input text into a stream of tokens for indexing.  In bleve, Analyzers are built up from modular components.
+
 * [Character Filters](Character Filters) strip out undesirable characters from the input.
 * [Tokenizers](Tokenizers) split input strings into a token stream.  Typically you're trying to create a token for each word.
 * [Token Filters](Token Filters) are chained together to perform additional post processing on the token stream.
