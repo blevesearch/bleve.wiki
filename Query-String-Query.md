@@ -12,3 +12,6 @@ When you query string includes multiple items, by default these are placed into 
 
 Example: `+description:water -light beer` will perform a [Boolean Query](Boolean Query) that MUST satisfy the Match Query for the term `water` in the `description` field, MUST NOT satisfy the Match Query for the term `light` in the default field, and SHOULD satisfy the Match Query for the term `beer` in the default field.  Result documents satisfying the SHOULD clause will score higher than those that do not.
 
+You can influence the relative importance of the clauses by suffixing clauses with the ^ operator followed by a number.
+
+Example: `description:water name:water^5` will perform Match queries for `water` in both the `name` and `description` fields, but documents having the term in the `name` field will score higher.
