@@ -1,0 +1,1 @@
+The zero-width non-joiner character filter replaces zero-width non-joiner characters with a space.
