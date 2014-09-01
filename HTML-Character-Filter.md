@@ -1,0 +1,1 @@
+The html character filter attempts to identify HTML tags from the input text and replace them with spaces.  The current implementation is an instance of the [Regular Expression](Regular Expression Character Filter) character filter.
