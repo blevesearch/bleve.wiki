@@ -1,0 +1,1 @@
+[Search this wiki using bleve](http://wikisearch.blevesearch.com/search/)
