@@ -1,0 +1,1 @@
+The prefix query finds documents containing terms that start with the provided prefix.
