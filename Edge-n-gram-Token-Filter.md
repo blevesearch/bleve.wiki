@@ -1,0 +1,1 @@
+The edge n-gram token filter will compute n-grams just like the [n-gram token filter](n-gram Token Filter), but all the computed n-grams are rooted at one side (either the front or the back).
