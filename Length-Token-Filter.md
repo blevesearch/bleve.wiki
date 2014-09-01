@@ -1,0 +1,1 @@
+The length filter identifies tokens which are either too long or too short.  There are two parameters, the minimum token length and the maximum token length.  Tokens that are either too long or too short are removed from the token stream.
