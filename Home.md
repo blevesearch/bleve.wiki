@@ -6,6 +6,8 @@ Welcome to the bleve wiki!
 
 [Text Analysis](wiki/Text-Analysis)
 
+[Example Applications](wiki/Example Applications)
+
 # Developers
 
 [Building](wiki/Building)
