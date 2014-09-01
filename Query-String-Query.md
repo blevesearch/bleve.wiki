@@ -15,3 +15,7 @@ Example: `+description:water -light beer` will perform a [Boolean Query](Boolean
 You can influence the relative importance of the clauses by suffixing clauses with the ^ operator followed by a number.
 
 Example: `description:water name:water^5` will perform Match queries for `water` in both the `name` and `description` fields, but documents having the term in the `name` field will score higher.
+
+You can perform numeric ranges by using the >, >=, <, and <= operators, followed by a numeric value.
+
+Example: `abv:>10` will perform an [Numeric Range Query](Numeric Range Query) on the `abv` field for values greater than ten.
