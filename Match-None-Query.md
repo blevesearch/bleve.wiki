@@ -1,0 +1,1 @@
+The match none query will not match any documents in the index.
