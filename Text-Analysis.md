@@ -13,3 +13,9 @@ And the query will search for terms: "water", "down".
 Now we see that the terms will match and the user will get search results.
 
 Stemming is just one way in which the text can be transformed, the key here is that choosing the right analyzer is essential to getting high quality search results.
+
+### Text Analysis in bleve
+
+* [Character Filters](Character Filters) strip out undesirable characters from the input.
+* [Tokenizers](Tokenizers) split input strings into a token stream.  Typically you're trying to create a token for each word.
+* [Token Filters](Token Filters) are chained together to perform additional post processing on the token stream.
