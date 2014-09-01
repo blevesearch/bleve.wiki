@@ -1,0 +1,1 @@
+A term query is the simplest possible query.  It performs an exact match in the index for the provided term.
