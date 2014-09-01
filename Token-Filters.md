@@ -1,6 +1,5 @@
 * [Apostrophe](Apostrophe Token Filter)
 * [CLD2](CLD2 Token Filter)
-* [Lowercase](Lowercase Token Filter)
 * [Edge n-gram](Edge n-gram Token Filter)
 * [Elision](Elision Token Filter)
 * [Keyword Marker](Keyword Marker Token Filter)
