@@ -1,1 +1,1 @@
-The numeric range query finds documents containing a numeric value in the specified field within the specified range.  You can omit one endpoint, but not both.  The `inclusiveMin` and `inclusiveEnd` properties control whether or not the end points are included or excluded.
+The numeric range query finds documents containing a numeric value in the specified field within the specified range.  You can omit one endpoint, but not both.  The `inclusiveMin` and `inclusiveMax` properties control whether or not the end points are included or excluded.
