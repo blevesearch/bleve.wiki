@@ -28,3 +28,16 @@ Let's say we have a document type called `blog`.  We can build a DocumentMapping
 blogMapping := bleve.NewDocumentMapping()
 indexMapping.AddDocumentMapping("blog", blogMapping)
 ```
+
+We can also set a catch-all mapping that will be used for any type that does not have an explicit mapping by setting the DefaultMapping field.
+
+## FieldMappings
+
+Documents are hierarchical and contain named fields.  These fields could be values or nested sub-documents.  We customize the behavior for a named field by setting a DocumentMapping for it.  Once we have a DocumentMapping for the named field, we can attach 0 or more FieldMappings to it.  The FieldMappings describe how we want the field to be interpreted and what we want inserted into the index.
+
+Let's say our blog documents have a string field `Name`.
+
+```go
+nameMapping := bleve.NewDocumentMapping()
+nameMapping.A
+```
