@@ -1,0 +1,1 @@
+In bleve, the IndexMapping describes how to your data model should be indexsed.
