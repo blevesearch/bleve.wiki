@@ -1,6 +1,6 @@
 The core of bleve can be built without any C/C++ libraries.  This means you can get and use bleve with:
 
-    go get github.com/couchbaselabs/bleve
+    go get github.com/couchbaselabs/bleve/...
 
 However, some of the more advanced functionality depends on C/C++ libraries.  The code using these libraries can be enabled by specifying the correct build tag.
 
