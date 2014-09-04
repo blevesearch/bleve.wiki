@@ -6,9 +6,7 @@ In the beer-sample dataset each beer is assigned a style.  This would be a commo
 
 ```go
     stylesFacet := bleve.NewFacetRequest("style", 3)
-    facets := bleve.NewFacetsRequest()
-    facets.AddFacetRequest("styles", stylesFacet)
-    searchRequest.Facets = facets
+    searchRequest.AddFacet("styles", stylesFacet)
 ```
 
 Here we have named the facet `styles` and requested the result to include the top 3 categories or buckets in the facet.  We have set the field to `style` which corresponds to the name we used when mapping the data.
@@ -26,9 +24,7 @@ In the beer-sample dataset each beer has a numeric `abv` or alcohol by volume fi
     abvFacet.AddNumericRange("low", nil, &lowToMidAbv)
     abvFacet.AddNumericRange("medium", &lowToMidAbv, &midToHighAbv)
     abvFacet.AddNumericRange("high", &midToHighAbv, nil)
-    facets := bleve.NewFacetsRequest()
-    facets.AddFacetRequest("abv", abvFacet)
-    searchRequest.Facets = facets
+    searchRequest.AddFacet("abv", abvFacet)
 ```
 
 ### DateTime Range Facet
@@ -40,7 +36,5 @@ In the beer-sample dataset each beer and brewery has a date `updated` describing
     updatedFacet := bleve.NewFacetRequest("updated", 2)
     updatedFacet.AddDateTimeRange("old", nil, &cutOffDate)
     updatedFacet.AddDateTimeRange("new", &cutOffDate, nil)
-    facets := bleve.NewFacetsRequest()
-    facets.AddFacetRequest("updated", updatedFacet)
-    searchRequest.Facets = facets
+    searchRequest.AddFacet("updated", updatedFacet)
 ```
