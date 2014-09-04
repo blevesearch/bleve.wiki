@@ -1,6 +1,7 @@
-bleve - modern text indexing for go
+## bleve wiki
 
-# Users
+### Users
+* [Getting Started](Getting Started)
 * [Terminology](wiki/Terminology)
 * [Text Analysis](wiki/Text-Analysis)
 * [Introduction to Index Mappings](Index Mapping)
@@ -12,6 +13,6 @@ bleve - modern text indexing for go
   * [Include Result Facets in the results](Result Faceting)
   * [Pronounce bleve](Pronunciation)
 
-# Developers
+### Developers
 * [Building](wiki/Building)
 * [Contributing](wiki/Contributing)
