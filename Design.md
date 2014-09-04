@@ -10,15 +10,19 @@ The analysis package contains all of the code related to analyzed text.  General
 
 The index package contains all of the code related to putting bits on disk in such a way to facilitate searching later.
 
-### HTTP
-
-An optional set of HTTP handler which expose bleve functionality over HTTP/JSON.
-
 #### Store
 The store package defines an general KV store interface.  This interface allows index implementations to plug in alternative KV stores easily.
 
 #### upside_down
 The upside_down package is the inverted index implementation.  It can use any Store implementation.  This has all of the details around how individual rows are encoded.
+
+### HTTP
+
+An optional set of HTTP handler which expose bleve functionality over HTTP/JSON.
+
+### Registry
+
+The registry package provides a convenient mechanism for applications to refer to search components through string names.  This also facilitates serializing index mappings and persisting them along with the index.
 
 ### Search
 
