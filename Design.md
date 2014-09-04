@@ -1,6 +1,10 @@
 # Package Structure
 
-bleve is organized into a large number of sub-packages.  The top-level package is designed in such a way that many applications may only ever need to import that one package.  However, advanced applications, particularly those interested in extending the core capabilities of bleve can import and work with the lower-level packages.
+bleve is organized into a large number of packages.
+
+## bleve
+
+The top-level bleve package is designed to provide an easy to use wrapper around all of the lower-level packages.
 
 ## Analysis 
 
