@@ -17,7 +17,7 @@ Without providing any other configuration options this will produce what is know
 
 ### Numeric Range Facet
 
-In the beer-sample dataset each beer has a numeric `abv` or alcohol by volume field.  With numeric ranges we can defined buckets to be bounded by numeric ranges.  In this example we define 3 buckets which cover all numeric values, corresponding to low, medium, and high alcohol content.
+In the beer-sample dataset each beer has a numeric `abv` or alcohol by volume field.  With numeric range facets we can defined buckets to be bounded by numeric ranges.  In this example we define 3 buckets which cover all numeric values, corresponding to low, medium, and high alcohol content.
 
 ```go
     var lowToMidAbv = 3.5
@@ -27,6 +27,20 @@ In the beer-sample dataset each beer has a numeric `abv` or alcohol by volume fi
     abvFacet.AddNumericRange("medium", &lowToMidAbv, &midToHighAbv)
     abvFacet.AddNumericRange("high", &midToHighAbv, nil)
     facets := bleve.NewFacetsRequest()
-    facets.AddFacetRequest("styles", stylesFacet)
+    facets.AddFacetRequest("abv", abvFacet)
+    searchRequest.Facets = facets
+```
+
+### DateTime Range Facet
+
+In the beer-sample dataset each beer and brewery has a date `updated` describing when the document was updated.  With date range facets we can defined buckets to be bounded by date ranges.  In this example we define 2 buckets which cover all date values, corresponding to those updated this year, and those updated prior to that.
+
+```go
+    var cutOffDate = time.Now().Add(-365*24*time.Hour)
+    updatedFacet := bleve.NewFacetRequest("updated", 2)
+    updatedFacet.AddNumericRange("old", nil, &cutOffDate)
+    updatedFacet.AddNumericRange("new", &cutOffDate, nil)
+    facets := bleve.NewFacetsRequest()
+    facets.AddFacetRequest("updated", updatedFacet)
     searchRequest.Facets = facets
 ```
