@@ -1,0 +1,1 @@
+I pronounce bleve as `blev-ee`.  This corresponds with its definition as an acronym for [boiling liquid expanding vapor explosion](http://en.wikipedia.org/wiki/Boiling_liquid_expanding_vapor_explosion) which was the inspiration for the name and logo.
