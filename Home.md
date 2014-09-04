@@ -8,6 +8,7 @@ bleve - modern text indexing for go
 * How do I ...?
   * [Ignore/Disable part of a document](Disabling Sections of Documents)
   * [Highlight matches in the results](Highlight Matches in Results )
+  * [Include Result Facets in the results](Result Faceting)
 
 # Developers
 * [Building](wiki/Building)
