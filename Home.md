@@ -5,6 +5,7 @@ bleve - modern text indexing for go
 * [Text Analysis](wiki/Text-Analysis)
 * [Introduction to Index Mappings](Index Mapping)
 * [Example Applications](wiki/Example Applications)
+* [Command-line Utilities](wiki/Utilties)
 * How do I ...?
   * [Ignore/Disable part of a document](Disabling Sections of Documents)
   * [Highlight matches in the results](Highlight Matches in Results )
