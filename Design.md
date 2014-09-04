@@ -6,6 +6,10 @@ bleve is organized into a large number of sub-packages.  The top-level package i
 
 The analysis package contains all of the code related to analyzed text.  Generally this package is independent of everything else.  Should not depend on the index or search packages.
 
+### Document
+
+The document package contains the code related to bleve documents and fields.  Documents contain fields.  This is the unit of indexing within bleve.
+
 ### Index
 
 The index package contains all of the code related to putting bits on disk in such a way to facilitate searching later.
