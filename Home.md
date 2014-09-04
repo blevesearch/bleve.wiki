@@ -1,4 +1,4 @@
-Welcome to the bleve wiki!
+bleve - modern text indexing for go
 
 # Users
 * [Terminology](wiki/Terminology)
