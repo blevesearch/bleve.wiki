@@ -12,6 +12,7 @@
   * [Highlight matches in the results](Highlight Matches in Results )
   * [Include Result Facets in the results](Result Faceting)
   * [Pronounce bleve](Pronunciation)
+* [Other Applications Using bleve](Applications using bleve)
 
 ### Developers
 * [Building](wiki/Building)
