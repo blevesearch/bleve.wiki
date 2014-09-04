@@ -1,5 +1,3 @@
-# Package Structure
-
 bleve is organized into a large number of packages.
 
 ## bleve
