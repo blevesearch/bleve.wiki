@@ -35,9 +35,23 @@ We can also set a catch-all mapping that will be used for any type that does not
 
 Documents are hierarchical and contain named fields.  These fields could be values or nested sub-documents.  We customize the behavior for a named field by setting a DocumentMapping for it.  Once we have a DocumentMapping for the named field, we can attach 0 or more FieldMappings to it.  The FieldMappings describe how we want the field to be interpreted and what we want inserted into the index.
 
-Let's say our blog documents have a string field `Name`.
+Let's say our blog documents have a string field `name` and we want to use the English analyzer for this field.
 
 ```go
-nameMapping := bleve.NewDocumentMapping()
-nameMapping.A
+nameFieldMapping := bleve.NewTextFieldMapping()
+nameFieldMapping.Analyzer = "en"
+blog.AddFieldMappingsAt("name", nameFieldMapping)
+```
+
+Now let's say our blog documents have a nested structure describing the `author` field field `name` and `email`.  This time lets say we want index (default) but not store the author name.  And we want to exclude the email address from the `_all` field.
+
+```go
+author := bleve.NewDocumentMapping()
+authorNameFieldMapping := bleve.NewTextFieldMapping()
+authorNameFieldMapping.Store = false
+author.AddFieldMappingsAt("name", authorFieldNameMapping)
+authorEmailFieldMapping := bleve.NewTextFieldMapping()
+authorEmailFieldMapping.IncludeInAll = false
+author.AddFieldMappingsAt("email", authorEmailFieldMapping)
+blog.AddSubDocumentMapping("author", author)
 ```
