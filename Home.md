@@ -7,6 +7,7 @@ bleve - modern text indexing for go
 * [Example Applications](wiki/Example Applications)
 * How do I ...?
   * [Ignore/Disable part of a document](Disabling Sections of Documents)
+  * [Highlight matches in the results](Highlight Matches in Results )
 
 # Developers
 * [Building](wiki/Building)
