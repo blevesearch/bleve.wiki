@@ -24,6 +24,26 @@ The upside_down package is the inverted index implementation.  It can use any St
 
 The search package contains all of the code to implement search functionality.  Depends on the interfaces exposed by the Index package, but should not depend on any of its implementation details.
 
+#### Collectors
+
+The collectors package is responsible for collecting the desirable results out of all the results.  Typically the top N by some criteria.
+
+#### Facets
+
+The facets package is responsible for building facet information from result sets.
+
+#### Highlight
+
+The highlight package is responsible for producing highlighted matching text in search results.
+
+#### Scorers
+
+The scorers package is responsible for scoring search result hits.  These results may be final or intermediate results.
+
+#### Searchers
+
+The searchers package contain the actual searcher implementations.
+
 ### Utils
 
 This package contains all of the command-line utilities.
