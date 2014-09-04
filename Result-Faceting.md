@@ -38,3 +38,16 @@ In the beer-sample dataset each beer and brewery has a date `updated` describing
     updatedFacet.AddDateTimeRange("new", &cutOffDate, nil)
     searchRequest.AddFacet("updated", updatedFacet)
 ```
+
+### Facet Results
+
+For each facet you build, a FacetResult is returned containing the following:
+
+* Field - the name of the field the facet was built on
+* Total - the total number of values encountered (if each document had one term, this should match the total number of documents in the search result)
+* Missing - the number of documents which do not have any value for this field
+* Other - the number of documents for which a value exists, but it was not in the top N number of facet buckets requested
+* Array of Facets - each Facet contains the count indicating the number of items in this facet range/bucket
+    * Term - Terms Facets include the name of the term
+    * Numeric Range - Numeric Range Facets include the range for this bucket
+    * DateTime Range - DateTime Range Facets include the datetime range for this bucket
