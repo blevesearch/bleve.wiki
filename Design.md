@@ -10,6 +10,10 @@ The analysis sub-package contains all of the code related to analyzed text.  Gen
 
 The index sub-package contains all of the code related to putting bits on disk in such a way to facilitate searching later.
 
+### HTTP
+
+An optional set of HTTP handler which expose bleve functionality over HTTP/JSON.
+
 #### Store
 The store sub-package defines an general KV store interface.  This interface allows index implementations to plug in alternative KV stores easily.
 
