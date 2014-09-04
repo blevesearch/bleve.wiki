@@ -17,3 +17,4 @@
 ### Developers
 * [Building](wiki/Building)
 * [Contributing](wiki/Contributing)
+* [Package Structure](Package Structure)
