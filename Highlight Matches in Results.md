@@ -28,7 +28,7 @@ Without any other configuration, it will automatically try to highlight any fiel
     searchRequest.Highlight.AddField(field)
 ```
 
-## Highlighters
+### Highlighters
 
 * [HTML](HTML Result Match Highlighter)
 * [ANSI](ANSI Result Match Highlighter)
