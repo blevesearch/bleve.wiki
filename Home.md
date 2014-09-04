@@ -6,6 +6,8 @@ Welcome to the bleve wiki!
 
 [Text Analysis](wiki/Text-Analysis)
 
+[Introduction to Index Mappings](Index Mapping)
+
 [Example Applications](wiki/Example Applications)
 
 # Developers
