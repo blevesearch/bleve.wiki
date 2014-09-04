@@ -55,3 +55,28 @@ authorEmailFieldMapping.IncludeInAll = false
 author.AddFieldMappingsAt("email", authorEmailFieldMapping)
 blog.AddSubDocumentMapping("author", author)
 ```
+
+This shows use of a few of the other flags in a FieldMapping.  Here is the list:
+
+* Index - index this field, defaults to true
+* Store - store this field, defaults to true
+* IncludeTermVectors - include term vectors for this field, defaults to true
+* IncludeInAll - includes this field in the compostie field named `_all`, defaults to true
+
+
+## Text Field specific options
+
+* Analyzer - the named analyzer to use on this field
+
+There are multiple levels at which you can configure the Default Analyzer if an explicit one isn't specified.
+
+1.  Each DocumentMapping has a field `DefaultAnalyzer`.  This means you can override the default analyzer for each sub-document.  
+2.  The IndexMapping also has a `DefaultAnalyzer`.  
+
+The `DefaultAnalyzer` configured with the longest path match to a field will be used.
+
+## Date Field spcecific options
+
+* DateFormat - the name of a DateTimeParser that will be used to parse a date stored as a string
+
+You can configure a DefaultDateTimeParser in the IndexMapping object.
