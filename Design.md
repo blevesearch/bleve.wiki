@@ -6,6 +6,38 @@ bleve is organized into a large number of sub-packages.  The top-level package i
 
 The analysis package contains all of the code related to analyzed text.  Generally this package is independent of everything else.  Should not depend on the index or search packages.
 
+#### Analyzers
+
+The analyzers package contain pre-built analyzers to for general purpose usage.
+
+#### ByteArrayConverters
+
+The byte array converters package contains utilities for interpreting byte arrays in common ways.
+
+#### CharFilters
+
+The char filters package contains implementations of the CharFilter interface.
+
+#### DateTime Parsers
+
+The date time parsers package contains implementation of the DateTimeParser interface.
+
+#### Language
+
+The language package contains sub-packages for language specific analysis.
+
+#### Token Filters
+
+The token filters package contains implementation of the TokenFilter interface.
+
+#### Token Maps
+
+The token maps package supports maintaining word or token lists.
+
+#### Tokenizers
+
+The tokenizers package contains implementations of the Tokenizer interface.
+
 ## Document
 
 The document package contains the code related to bleve documents and fields.  Documents contain fields.  This is the unit of indexing within bleve.
