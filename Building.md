@@ -6,18 +6,44 @@ However, some of the more advanced functionality depends on C/C++ libraries.  Th
 
 In general, bleve expects these libraries to be built and installed in the standard system locations.  If not, it is up to you to set the appropriate CGO_... environment variables so that the libraries and headers can be found.
 
-## leveldb
+## LevelDB
 
-https://code.google.com/p/leveldb/
+Bleve supports using [LevelDB](https://code.google.com/p/leveldb/) as a KVStore implementation.  At this time, this is the fastest KVStore implementation available for bleve.  So if maximum performance is your goal, consider building with support for LevelDB.
 
-## icu
+To include support for the leveldb KVStore implementation include the build tag:
 
-http://site.icu-project.org/
+```-tags leveldb```
+
+## ICU
+
+Bleve supports using the [ICU](http://site.icu-project.org/) project to tokenize words using their implementation of the standard for [Unicode Text Segmentation at Word Boundaries](http://www.unicode.org/reports/tr29/).  Some of the language specific analyzers depend on this tokenizer.
+
+To include support for the analysis components requiring ICU, include the build tag:
+
+```-tags icu```
 
 ## libstemmer
 
-http://snowball.tartarus.org/download.php
+Bleve supports using the [libstemmer](http://snowball.tartarus.org/download.php) library to stem words for many languages.  Many of the language specific analyzers depend on this library.
+
+To include support for the analysis components requiring libstemmer, include the build tag:
+
+```-tags libstemmer```
 
 ## cld2
 
-https://code.google.com/p/cld2/
+Bleve supports using the [cld2](https://code.google.com/p/cld2/) library to determine the language of a sample of text.  This is implemented as a token filter which will return the result as a ISO 639 language code.
+
+To include support for the detect_lang token filter, include the build tag:
+
+```-tags cld2```
+
+## Short-cut to include all the optional dependencies
+
+Building with multiple build tags can be cumbersome:
+
+```-tags 'leveldb icu libstemmer cld2'```
+
+As a shortcut you can instead use:
+
+```-tags full```
