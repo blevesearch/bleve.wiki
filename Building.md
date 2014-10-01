@@ -18,6 +18,8 @@ To include support for the leveldb KVStore implementation include the build tag:
 
 Bleve supports using the [ICU](http://site.icu-project.org/) project to tokenize words using their implementation of the standard for [Unicode Text Segmentation at Word Boundaries](http://www.unicode.org/reports/tr29/).  Some of the language specific analyzers depend on this tokenizer.
 
+NOTE: It is recommended to get the most recent version of ICU possible.  Older versions often included with distributions do not support language based tokenization.
+
 To include support for the analysis components requiring ICU, include the build tag:
 
 ```-tags icu```
