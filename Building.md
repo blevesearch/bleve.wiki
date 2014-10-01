@@ -47,3 +47,20 @@ Building with multiple build tags can be cumbersome:
 As a shortcut you can instead use:
 
 ```-tags full```
+
+## Platform Specific Instructions
+
+The following sections are user-contributed instructions for satisfying all the dependencies on particular platforms.
+
+### Ubuntu 14.04 LTS (Trusty Tahr)
+
+```
+$ sudo apt-get install libleveldb-dev libstemmer-dev libicu-dev svn build-essential
+$ go get -u -v  github.com/blevesearch/bleve
+$ cd $GOPATH/github.com/blevesearch/bleve/analysis/token_filters/cld2
+$ svn co http://cld2.googlecode.com/svn/trunk cld2-read-only
+$ cd cld2-read-only/internal/
+$ ./compile_libs.sh
+$ sudo cp *.so /usr/local/lib
+$ go get -u -v -tags full github.com/blevesearch/bleve
+```
