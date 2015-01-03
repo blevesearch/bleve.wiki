@@ -34,8 +34,8 @@ In the beer-sample dataset each beer and brewery has a date `updated` describing
 ```go
     var cutOffDate = time.Now().Add(-365*24*time.Hour)
     updatedFacet := bleve.NewFacetRequest("updated", 2)
-    updatedFacet.AddDateTimeRange("old", nil, &cutOffDate)
-    updatedFacet.AddDateTimeRange("new", &cutOffDate, nil)
+    updatedFacet.AddDateTimeRange("old", time.Unix(0, 0), cutOffDate)
+    updatedFacet.AddDateTimeRange("new", cutOffDate, time.Unix(999999999, 999999999))
     searchRequest.AddFacet("updated", updatedFacet)
 ```
 
