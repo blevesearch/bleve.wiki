@@ -59,7 +59,7 @@ The following sections are user-contributed instructions for satisfying all the 
 ```
 $ sudo apt-get install libleveldb-dev libstemmer-dev libicu-dev svn build-essential
 $ go get -u -v  github.com/blevesearch/bleve
-$ cd $GOPATH/github.com/blevesearch/bleve/analysis/token_filters/cld2
+$ cd $GOPATH/src/github.com/blevesearch/bleve/analysis/token_filters/cld2
 $ svn co http://cld2.googlecode.com/svn/trunk cld2-read-only
 $ cd cld2-read-only/internal/
 $ ./compile_libs.sh
