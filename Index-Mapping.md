@@ -40,7 +40,7 @@ Let's say our blog documents have a string field `name` and we want to use the E
 ```go
 nameFieldMapping := bleve.NewTextFieldMapping()
 nameFieldMapping.Analyzer = "en"
-blog.AddFieldMappingsAt("name", nameFieldMapping)
+blogMapping.AddFieldMappingsAt("name", nameFieldMapping)
 ```
 
 Now let's say our blog documents have a nested structure describing the `author` field field `name` and `email`.  This time lets say we want index (default) but not store the author name.  And we want to exclude the email address from the `_all` field.
