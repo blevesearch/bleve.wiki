@@ -75,7 +75,7 @@ There are multiple levels at which you can configure the Default Analyzer if an 
 
 The `DefaultAnalyzer` configured with the longest path match to a field will be used.
 
-## Date Field spcecific options
+## Date Field specific options
 
 * DateFormat - the name of a DateTimeParser that will be used to parse a date stored as a string
 
