@@ -1,5 +1,17 @@
 The following applications use bleve.  Add yours to the list!
 
-* https://github.com/couchbaselabs/cbft - allows full-text searches of documents from Couchbase Server, powered by bleve
+## cbft
+Full-text searches of Couchbase Server, powered by bleve.
+* https://github.com/couchbaselabs/cbft
+
+## docker bleve wiki indexer
+Dockerizing the bleve library to search the bleve wiki.
 * https://github.com/lgs/docker-bleve-wiki-indexer
+
+## goin
+A full text search indexer for your files on disk.
+* https://bitbucket.org/zaphar/goin
+
+## tpb-search
+Locally index and search database dumps from https://openbay.isohunt.to
 * https://github.com/peterhellberg/tpb-search
