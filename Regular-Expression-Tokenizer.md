@@ -1,1 +1,0 @@
-The Regular Expression Tokenizer will tokenize input using a configurable regular expression.  The regular expression should match token text.  See the [Whitespace Tokenizer](Whitespace Tokenizer) for an example of its usage.

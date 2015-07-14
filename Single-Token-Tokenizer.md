@@ -1,1 +1,0 @@
-The Single Token Tokenizer will return the entire input bytes as a single token.

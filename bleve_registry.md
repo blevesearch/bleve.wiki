@@ -1,1 +1,0 @@
-The bleve_registry command lets you inspect which named components were compiled into this version of bleve.  As bleve allows for optionally including or excluding a number of components, this can be a helpful way to see what you have available.

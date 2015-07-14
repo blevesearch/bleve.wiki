@@ -1,1 +1,0 @@
-The truncate token filter truncates each input token to a maximum token length.

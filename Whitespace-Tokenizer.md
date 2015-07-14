@@ -1,1 +1,0 @@
-The Whitespace Tokenizer is an instance of the [Regular Expression Tokenizer](Regular Expression Tokenizer).  It uses the regular expression `\w+`.  For many western languages this may work well as a simple tokenizer.

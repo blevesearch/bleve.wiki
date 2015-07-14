@@ -1,1 +1,0 @@
-The Stop Token Filter is configured with a map of tokens that should be removed from the token stream.

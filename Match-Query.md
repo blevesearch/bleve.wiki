@@ -1,3 +1,0 @@
-A match query is like a term query, but the input text is analyzed first.  An attempt is made to use the same analyzer that was used when the field was indexed.
-
-The match query can optionally perform fuzzy matching.  If the fuzziness parameter is set to a non-zero integer the analyzed text will be matched with the specified level of fuzziness.  Also, the prefix_length parameter can be used to require that the term also have the same prefix of the specified length.

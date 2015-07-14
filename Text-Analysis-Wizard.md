@@ -1,1 +1,0 @@
-The text analysis wizard is a new tool we've built to help users explore the text analysis process.

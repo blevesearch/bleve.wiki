@@ -1,1 +1,0 @@
-The n-gram token filter computes n-grams from each input token.  There are two parameters, the minimum and maximum n-gram length.

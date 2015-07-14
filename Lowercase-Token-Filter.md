@@ -1,1 +1,0 @@
-The Lowercase Token Filter will examine each input token and map all Unicode letters to their lower case.

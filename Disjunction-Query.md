@@ -1,1 +1,0 @@
-The disjunction query is a compound query.  Result documents must satisfy a configurable `min` number of child queries.  By default this `min` is set to 1.
