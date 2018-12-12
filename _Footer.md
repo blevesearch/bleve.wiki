@@ -1,1 +1,3 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?><V2T><guid>fguxkgqk6</guid><transcription><transcriptionProcessing><provider></provider><qos></qos><technology>Computer</technology><comment></comment></transcriptionProcessing><messageCount>1</messageCount><transcriptionMessage><languageCode>en</languageCode><text>What&apos;s up you stupid [...] [...] [...] [...] doing about the same place. You can go and everything the [...] time you coming on [...] piece of [...] [...].</text><text-html><![CDATA[What&apos;s up you stupid [...] [...] [...] [...] doing about the same place. You can go and everything the [...] time you coming on [...] piece of [...] [...].]]></text-html><parsedText/></transcriptionMessage></transcription><advertisement/></V2T>
+
+what hell...
